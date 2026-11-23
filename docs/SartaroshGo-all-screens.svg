@@ -1,0 +1,469 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2238" height="948" viewBox="0 0 2238 948">
+<rect width="2238" height="948" fill="#e9e9e9"/>
+<text x="48" y="36" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5c5c5c">01 Directory</text>
+<g transform="translate(48 56)"><defs><clipPath id="clip-01-Directory"><rect width="390" height="844"/></clipPath></defs>
+<g id="01-Directory" clip-path="url(#clip-01-Directory)">
+<rect id="background" x="0" y="0" width="390" height="844" fill="#fafafa"/>
+<g id="status-bar">
+<rect x="0" y="0" width="390" height="47" fill="#000000"/>
+<text x="40" y="31" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="300" y="22" width="3" height="4" rx="0.5" fill="#ffffff"/>
+<rect x="305" y="20" width="3" height="6" rx="0.5" fill="#ffffff"/>
+<rect x="310" y="18" width="3" height="8" rx="0.5" fill="#ffffff"/>
+<rect x="315" y="16" width="3" height="10" rx="0.5" fill="#ffffff"/>
+<path d="M327 19.5a8 8 0 0 1 11 0M329.5 22.3a4.5 4.5 0 0 1 6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><circle cx="332.5" cy="25" r="1.3" fill="#ffffff"/>
+<rect x="344.5" y="16.5" width="23" height="11" rx="3" fill="none" stroke="#a3a3a3" stroke-width="1"/>
+<rect x="346" y="18" width="18" height="8" rx="1.5" fill="#ffffff"/>
+<rect x="369" y="20" width="1.6" height="4" rx="0.8" fill="#a3a3a3"/>
+</g>
+<g id="navbar">
+<rect x="0" y="47" width="390" height="56" fill="#000000"/>
+<text id="wordmark" x="16" y="82" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.19" fill="#ffffff">Sartarosh<tspan fill="#ff4fa3">Go</tspan></text>
+<text x="210" y="80" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle">Sartaroshlar</text>
+<rect id="active-indicator" x="166" y="100" width="88" height="3" fill="#ff4fa3"/>
+<text x="324" y="80" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#a3a3a3" text-anchor="middle">Buyurtmalarim</text>
+</g>
+<g id="search">
+<rect x="16.5" y="119.5" width="357" height="47" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<g id="icon-search" transform="translate(28 131) scale(1)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></g>
+<text x="62" y="149" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5c5c5c">Usta yoki salon nomi</text>
+</g>
+<g id="filter-chips">
+<rect x="16" y="183" width="82" height="36" fill="#111111"/>
+<text x="57" y="206" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle">Hammasi</text>
+<rect x="106.5" y="183.5" width="93" height="35" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="153" y="206" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#111111" text-anchor="middle">Chilonzor</text>
+<rect x="208.5" y="183.5" width="97" height="35" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="257" y="206" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#111111" text-anchor="middle">Yunusobod</text>
+<rect x="314.5" y="183.5" width="129" height="35" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="379" y="206" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#111111" text-anchor="middle">Mirzo Ulugʻbek</text>
+</g>
+<text x="16" y="251" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">YAQIN ATROFDA</text>
+<text x="374" y="251" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="end">12 ta usta</text>
+<g id="barber-card / Alisher Qosimov">
+<rect x="0" y="263" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="350" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="279" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="313.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">AQ</text>
+<text x="88" y="296" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Alisher Qosimov</text>
+<text x="88" y="315" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Usta Barber · Chilonzor-9</text>
+<g id="icon-star" transform="translate(88 322) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="334" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.9</text>
+<text x="129" y="334" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(128) · 60 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="289.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="312.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<g id="barber-card / Bobur Rahimov">
+<rect x="0" y="351" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="438" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="367" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="401.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">BR</text>
+<text x="88" y="384" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Bobur Rahimov</text>
+<text x="88" y="403" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Fade Room · Yunusobod-4</text>
+<g id="icon-star" transform="translate(88 410) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="422" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.8</text>
+<text x="129" y="422" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(96) · 55 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="377.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="400.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<g id="barber-card / Sherzod Tursunov">
+<rect x="0" y="439" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="526" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="455" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="489.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">ST</text>
+<text x="88" y="472" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Sherzod Tursunov</text>
+<text x="88" y="491" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Barber 21 · Mirzo Ulugʻbek</text>
+<g id="icon-star" transform="translate(88 498) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="510" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.7</text>
+<text x="129" y="510" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(41) · 45 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="465.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="488.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<g id="barber-card / Jamshid Aliyev">
+<rect x="0" y="527" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="614" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="543" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="577.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">JA</text>
+<text x="88" y="560" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Jamshid Aliyev</text>
+<text x="88" y="579" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Qirol · Sergeli-3</text>
+<g id="icon-star" transform="translate(88 586) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="598" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.7</text>
+<text x="129" y="598" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(63) · 50 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="553.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="576.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<g id="barber-card / Diyor Karimov">
+<rect x="0" y="615" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="702" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="631" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="665.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">DK</text>
+<text x="88" y="648" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Diyor Karimov</text>
+<text x="88" y="667" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Old Town · Shayxontohur</text>
+<g id="icon-star" transform="translate(88 674) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="686" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.6</text>
+<text x="129" y="686" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(37) · 40 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="641.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="664.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<g id="barber-card / Rustam Nazarov">
+<rect x="0" y="703" width="390" height="88" fill="#ffffff"/>
+<rect x="0" y="790" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="719" width="56" height="56" fill="#f2f2f2"/>
+<text x="44" y="753.44" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="middle">RN</text>
+<text x="88" y="736" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Rustam Nazarov</text>
+<text x="88" y="755" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Usta Barber · Chilonzor-5</text>
+<g id="icon-star" transform="translate(88 762) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="105" y="774" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.6</text>
+<text x="129" y="774" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(52) · 55 000 soʻmdan</text>
+<g id="button-secondary">
+<rect x="290.5" y="729.5" width="83" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="332" y="752.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111" text-anchor="middle">Tanlash</text>
+</g>
+</g>
+<rect id="home-indicator" x="128" y="830" width="134" height="5" rx="2.5" fill="#111111"/>
+</g>
+</g>
+<text x="486" y="36" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5c5c5c">02 Services</text>
+<g transform="translate(486 56)"><defs><clipPath id="clip-02-Services"><rect width="390" height="844"/></clipPath></defs>
+<g id="02-Services" clip-path="url(#clip-02-Services)">
+<rect id="background" x="0" y="0" width="390" height="844" fill="#fafafa"/>
+<g id="status-bar">
+<rect x="0" y="0" width="390" height="47" fill="#000000"/>
+<text x="40" y="31" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="300" y="22" width="3" height="4" rx="0.5" fill="#ffffff"/>
+<rect x="305" y="20" width="3" height="6" rx="0.5" fill="#ffffff"/>
+<rect x="310" y="18" width="3" height="8" rx="0.5" fill="#ffffff"/>
+<rect x="315" y="16" width="3" height="10" rx="0.5" fill="#ffffff"/>
+<path d="M327 19.5a8 8 0 0 1 11 0M329.5 22.3a4.5 4.5 0 0 1 6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><circle cx="332.5" cy="25" r="1.3" fill="#ffffff"/>
+<rect x="344.5" y="16.5" width="23" height="11" rx="3" fill="none" stroke="#a3a3a3" stroke-width="1"/>
+<rect x="346" y="18" width="18" height="8" rx="1.5" fill="#ffffff"/>
+<rect x="369" y="20" width="1.6" height="4" rx="0.8" fill="#a3a3a3"/>
+</g>
+<g id="navbar">
+<rect x="0" y="47" width="390" height="56" fill="#000000"/>
+<g id="icon-back" transform="translate(10 63) scale(1)" color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></g>
+<text x="46" y="81" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Alisher Qosimov</text>
+</g>
+<g id="barber-header">
+<rect x="0" y="103" width="390" height="148" fill="#ffffff"/>
+<rect x="16" y="119" width="72" height="72" fill="#f2f2f2"/>
+<text x="52" y="163.28" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#111111" text-anchor="middle">AQ</text>
+<text x="104" y="142" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">Alisher Qosimov</text>
+<text x="104" y="162" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Usta Barber · 8 yillik tajriba</text>
+<g id="icon-star" transform="translate(104 171) scale(0.583333)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" stroke="none"/></g>
+<text x="121" y="183" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111111">4.9</text>
+<text x="145" y="183" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">(128 sharh)</text>
+<g id="icon-pin" transform="translate(16 205) scale(0.75)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.2A7 7 0 0 1 19 9.8C19 14.9 12 21 12 21z"/><circle cx="12" cy="10" r="2.5"/></g>
+<text x="42" y="219" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Chilonzor-9, Qatortol koʻchasi 12</text>
+<g id="icon-clock" transform="translate(16 227) scale(0.75)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g>
+<text x="42" y="241" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Har kuni 09:00–21:00</text>
+<rect x="0" y="250" width="390" height="1" fill="#e3e3e3"/>
+</g>
+<text x="16" y="283" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">XIZMATLAR</text>
+<text x="374" y="283" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c" text-anchor="end">Narxlar qatʼiy</text>
+<g id="service-row / Erkaklar sochi olish">
+<rect x="0" y="295" width="390" height="76" fill="#ffffff"/>
+<rect x="0" y="370" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="322" width="22" height="22" rx="2" fill="#111111"/>
+<g id="icon-check" transform="translate(19 325) scale(0.666667)" color="#ffffff" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></g>
+<text x="52" y="329" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#111111">Erkaklar sochi olish</text>
+<text x="52" y="348" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">30 daq</text>
+<text x="374" y="338" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">60 000 soʻm</text>
+</g>
+<g id="service-row / Soqol tekislash">
+<rect x="0" y="371" width="390" height="76" fill="#ffffff"/>
+<rect x="0" y="446" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16" y="398" width="22" height="22" rx="2" fill="#111111"/>
+<g id="icon-check" transform="translate(19 401) scale(0.666667)" color="#ffffff" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></g>
+<text x="52" y="405" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#111111">Soqol tekislash</text>
+<text x="52" y="424" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">20 daq</text>
+<text x="374" y="414" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">35 000 soʻm</text>
+</g>
+<g id="service-row / Qirol soqoli va issiq sochiq">
+<rect x="0" y="447" width="390" height="76" fill="#ffffff"/>
+<rect x="0" y="522" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16.75" y="474.75" width="20.5" height="20.5" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="52" y="481" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#111111">Qirol soqoli va issiq sochiq</text>
+<text x="52" y="500" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">25 daq</text>
+<text x="374" y="490" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">45 000 soʻm</text>
+</g>
+<g id="service-row / Bosh yuvish va turmaklash">
+<rect x="0" y="523" width="390" height="76" fill="#ffffff"/>
+<rect x="0" y="598" width="390" height="1" fill="#e3e3e3"/>
+<rect x="16.75" y="550.75" width="20.5" height="20.5" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="52" y="557" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#111111">Bosh yuvish va turmaklash</text>
+<text x="52" y="576" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">15 daq</text>
+<text x="374" y="566" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">20 000 soʻm</text>
+</g>
+<text x="16" y="631" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Toʻlov sartaroshxonada (naqd yoki karta)</text>
+<g id="summary-bar">
+<rect x="0" y="734" width="390" height="110" fill="#ffffff"/>
+<rect x="0" y="734" width="390" height="1" fill="#e3e3e3"/>
+<text x="16" y="758" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">JAMI</text>
+<text x="16" y="784" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">95 000 soʻm</text>
+<text x="16" y="802" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">2 xizmat · 50 daq</text>
+<g id="button-primary">
+<rect x="214" y="748" width="160" height="48" fill="#d6006f"/>
+<text x="294" y="777.4" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Vaqtni tanlash</text>
+</g>
+</g>
+<rect id="home-indicator" x="128" y="830" width="134" height="5" rx="2.5" fill="#111111"/>
+</g>
+</g>
+<text x="924" y="36" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5c5c5c">03 Slots</text>
+<g transform="translate(924 56)"><defs><clipPath id="clip-03-Slots"><rect width="390" height="844"/></clipPath></defs>
+<g id="03-Slots" clip-path="url(#clip-03-Slots)">
+<rect id="background" x="0" y="0" width="390" height="844" fill="#fafafa"/>
+<g id="status-bar">
+<rect x="0" y="0" width="390" height="47" fill="#000000"/>
+<text x="40" y="31" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="300" y="22" width="3" height="4" rx="0.5" fill="#ffffff"/>
+<rect x="305" y="20" width="3" height="6" rx="0.5" fill="#ffffff"/>
+<rect x="310" y="18" width="3" height="8" rx="0.5" fill="#ffffff"/>
+<rect x="315" y="16" width="3" height="10" rx="0.5" fill="#ffffff"/>
+<path d="M327 19.5a8 8 0 0 1 11 0M329.5 22.3a4.5 4.5 0 0 1 6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><circle cx="332.5" cy="25" r="1.3" fill="#ffffff"/>
+<rect x="344.5" y="16.5" width="23" height="11" rx="3" fill="none" stroke="#a3a3a3" stroke-width="1"/>
+<rect x="346" y="18" width="18" height="8" rx="1.5" fill="#ffffff"/>
+<rect x="369" y="20" width="1.6" height="4" rx="0.8" fill="#a3a3a3"/>
+</g>
+<g id="navbar">
+<rect x="0" y="47" width="390" height="56" fill="#000000"/>
+<g id="icon-back" transform="translate(10 63) scale(1)" color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></g>
+<text x="46" y="81" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Sana va vaqt</text>
+</g>
+<g id="booking-context">
+<rect x="0" y="103" width="390" height="48" fill="#ffffff"/>
+<text x="16" y="132" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Alisher Qosimov · Soch olish, Soqol tekislash</text>
+<rect x="0" y="150" width="390" height="1" fill="#e3e3e3"/>
+</g>
+<text x="16" y="183" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">KUN</text>
+<g id="day-strip">
+<rect x="16.5" y="195.5" width="63" height="59" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="48" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5c5c5c" text-anchor="middle" letter-spacing="0.88">BUGUN</text>
+<text x="48" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">23 Noy</text>
+<rect x="88" y="195" width="64" height="60" fill="#111111"/>
+<text x="120" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a3a3a3" text-anchor="middle" letter-spacing="0.88">ERTAGA</text>
+<text x="120" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">24 Noy</text>
+<rect x="160.5" y="195.5" width="63" height="59" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="192" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5c5c5c" text-anchor="middle" letter-spacing="0.88">CHOR</text>
+<text x="192" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">25 Noy</text>
+<rect x="232.5" y="195.5" width="63" height="59" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="264" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5c5c5c" text-anchor="middle" letter-spacing="0.88">PAY</text>
+<text x="264" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">26 Noy</text>
+<rect x="304.5" y="195.5" width="63" height="59" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="336" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5c5c5c" text-anchor="middle" letter-spacing="0.88">JU</text>
+<text x="336" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">27 Noy</text>
+<rect x="376" y="195" width="64" height="60" fill="#f2f2f2"/>
+<text x="408" y="220" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#8a8a8a" text-anchor="middle" letter-spacing="0.88">SHA</text>
+<text x="408" y="240" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle">28 Noy</text>
+</g>
+<text x="16" y="287" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">ERTALAB</text>
+<g id="slot-grid / Ertalab">
+<rect x="16.5" y="299.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="57.75" y="326" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">09:00</text>
+<rect x="107.5" y="299" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="149.25" y="326" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">09:30</text>
+<rect x="199.5" y="299.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="240.75" y="326" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">10:00</text>
+<rect x="291" y="299.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="332.25" y="326" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">10:30</text>
+<rect x="16" y="351" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="57.75" y="378" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">11:00</text>
+<rect x="108" y="351.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="149.25" y="378" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">11:30</text>
+</g>
+<text x="16" y="431" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">KUNDUZI</text>
+<g id="slot-grid / Kunduzi">
+<rect x="16.5" y="443.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="57.75" y="470" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">12:00</text>
+<rect x="108" y="443.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="149.25" y="470" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">12:30</text>
+<rect x="199" y="443" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="240.75" y="470" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">14:00</text>
+<rect x="291" y="443.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="332.25" y="470" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">14:30</text>
+<rect x="16.5" y="495.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="57.75" y="522" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">15:00</text>
+<rect x="107.5" y="495" width="83.5" height="44" fill="#d6006f"/>
+<text x="149.25" y="522" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">15:30</text>
+<rect x="199" y="495" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="240.75" y="522" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">16:00</text>
+<rect x="291" y="495.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="332.25" y="522" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">16:30</text>
+</g>
+<text x="16" y="575" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">KECHQURUN</text>
+<g id="slot-grid / Kechqurun">
+<rect x="16" y="587" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="57.75" y="614" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">17:00</text>
+<rect x="108" y="587.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="149.25" y="614" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">17:30</text>
+<rect x="199.5" y="587.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="240.75" y="614" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">18:00</text>
+<rect x="290.5" y="587" width="83.5" height="44" fill="#f2f2f2"/>
+<text x="332.25" y="614" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8a8a8a" text-anchor="middle" text-decoration="line-through">18:30</text>
+<rect x="16.5" y="639.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="57.75" y="666" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">19:00</text>
+<rect x="108" y="639.5" width="82.5" height="43" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="149.25" y="666" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">19:30</text>
+</g>
+<g id="summary-bar">
+<rect x="0" y="734" width="390" height="110" fill="#ffffff"/>
+<rect x="0" y="734" width="390" height="1" fill="#e3e3e3"/>
+<text x="16" y="758" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">JAMI</text>
+<text x="16" y="784" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">95 000 soʻm</text>
+<text x="16" y="802" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Ertaga, 24 Noy · 15:30</text>
+<g id="button-primary">
+<rect x="214" y="748" width="160" height="48" fill="#d6006f"/>
+<text x="294" y="777.4" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Davom etish</text>
+</g>
+</g>
+<rect id="home-indicator" x="128" y="830" width="134" height="5" rx="2.5" fill="#111111"/>
+</g>
+</g>
+<text x="1362" y="36" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5c5c5c">04 Checkout</text>
+<g transform="translate(1362 56)"><defs><clipPath id="clip-04-Checkout"><rect width="390" height="844"/></clipPath></defs>
+<g id="04-Checkout" clip-path="url(#clip-04-Checkout)">
+<rect id="background" x="0" y="0" width="390" height="844" fill="#fafafa"/>
+<g id="status-bar">
+<rect x="0" y="0" width="390" height="47" fill="#000000"/>
+<text x="40" y="31" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="300" y="22" width="3" height="4" rx="0.5" fill="#ffffff"/>
+<rect x="305" y="20" width="3" height="6" rx="0.5" fill="#ffffff"/>
+<rect x="310" y="18" width="3" height="8" rx="0.5" fill="#ffffff"/>
+<rect x="315" y="16" width="3" height="10" rx="0.5" fill="#ffffff"/>
+<path d="M327 19.5a8 8 0 0 1 11 0M329.5 22.3a4.5 4.5 0 0 1 6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><circle cx="332.5" cy="25" r="1.3" fill="#ffffff"/>
+<rect x="344.5" y="16.5" width="23" height="11" rx="3" fill="none" stroke="#a3a3a3" stroke-width="1"/>
+<rect x="346" y="18" width="18" height="8" rx="1.5" fill="#ffffff"/>
+<rect x="369" y="20" width="1.6" height="4" rx="0.8" fill="#a3a3a3"/>
+</g>
+<g id="navbar">
+<rect x="0" y="47" width="390" height="56" fill="#000000"/>
+<g id="icon-back" transform="translate(10 63) scale(1)" color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></g>
+<text x="46" y="81" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Mijoz maʼlumotlari</text>
+</g>
+<g id="field / Ism">
+<text x="16" y="135" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#111111" letter-spacing="0.96">ISM</text>
+<rect x="16.5" y="143.5" width="357" height="47" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="28" y="172" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#111111">Jasur Karimov</text>
+</g>
+<g id="field / Telefon (focused)">
+<text x="16" y="223" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#111111" letter-spacing="0.96">TELEFON RAQAMI</text>
+<rect x="17" y="232" width="356" height="46" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="28" y="260" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#5c5c5c">+998</text>
+<text x="72" y="260" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#111111">90 123 45 67</text>
+<rect id="caret" x="177" y="246" width="1.5" height="19" fill="#111111"/>
+<text x="16" y="297" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">9 ta raqam, masalan 90 123 45 67</text>
+</g>
+<g id="field / Izoh">
+<text x="16" y="335" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#111111" letter-spacing="0.96">IZOH</text>
+<rect x="16.5" y="343.5" width="357" height="87" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/>
+<text x="28" y="370" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5c5c5c">Masalan: yonlari 2 mm fade</text>
+<text x="16" y="449" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Ixtiyoriy</text>
+</g>
+<text x="16" y="489" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">BUYURTMA</text>
+<g id="order-summary">
+<rect x="16.5" y="501.5" width="357" height="203" fill="#ffffff" stroke="#e3e3e3" stroke-width="1"/>
+<text x="32" y="529" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Alisher Qosimov · Usta Barber</text>
+<text x="32" y="551" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5c5c5c">Ertaga, 24 Noyabr · 15:30</text>
+<rect x="32" y="567" width="326" height="1" fill="#e3e3e3"/>
+<text x="32" y="593" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Soch olish</text>
+<text x="358" y="593" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="end">60 000 soʻm</text>
+<text x="32" y="619" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Soqol tekislash</text>
+<text x="358" y="619" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="end">35 000 soʻm</text>
+<text x="32" y="645" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5c5c5c">Davomiyligi</text>
+<text x="358" y="645" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="end">50 daq</text>
+<rect x="32" y="661" width="326" height="1" fill="#e3e3e3"/>
+<text x="32" y="689" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Jami</text>
+<text x="358" y="689" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">95 000 soʻm</text>
+</g>
+<g id="summary-bar">
+<rect x="0" y="734" width="390" height="110" fill="#ffffff"/>
+<rect x="0" y="734" width="390" height="1" fill="#e3e3e3"/>
+<text x="16" y="758" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5c5c5c" letter-spacing="0.96">JAMI</text>
+<text x="16" y="784" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">95 000 soʻm</text>
+<text x="16" y="802" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Naqd yoki karta</text>
+<g id="button-primary">
+<rect x="174" y="748" width="200" height="48" fill="#d6006f"/>
+<text x="274" y="777.4" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Buyurtmani tasdiqlash</text>
+</g>
+</g>
+<rect id="home-indicator" x="128" y="830" width="134" height="5" rx="2.5" fill="#111111"/>
+</g>
+</g>
+<text x="1800" y="36" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5c5c5c">05 My-bookings</text>
+<g transform="translate(1800 56)"><defs><clipPath id="clip-05-My-bookings"><rect width="390" height="844"/></clipPath></defs>
+<g id="05-My-bookings" clip-path="url(#clip-05-My-bookings)">
+<rect id="background" x="0" y="0" width="390" height="844" fill="#fafafa"/>
+<g id="status-bar">
+<rect x="0" y="0" width="390" height="47" fill="#000000"/>
+<text x="40" y="31" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="300" y="22" width="3" height="4" rx="0.5" fill="#ffffff"/>
+<rect x="305" y="20" width="3" height="6" rx="0.5" fill="#ffffff"/>
+<rect x="310" y="18" width="3" height="8" rx="0.5" fill="#ffffff"/>
+<rect x="315" y="16" width="3" height="10" rx="0.5" fill="#ffffff"/>
+<path d="M327 19.5a8 8 0 0 1 11 0M329.5 22.3a4.5 4.5 0 0 1 6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><circle cx="332.5" cy="25" r="1.3" fill="#ffffff"/>
+<rect x="344.5" y="16.5" width="23" height="11" rx="3" fill="none" stroke="#a3a3a3" stroke-width="1"/>
+<rect x="346" y="18" width="18" height="8" rx="1.5" fill="#ffffff"/>
+<rect x="369" y="20" width="1.6" height="4" rx="0.8" fill="#a3a3a3"/>
+</g>
+<g id="navbar">
+<rect x="0" y="47" width="390" height="56" fill="#000000"/>
+<text id="wordmark" x="16" y="82" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.19" fill="#ffffff">Sartarosh<tspan fill="#ff4fa3">Go</tspan></text>
+<text x="210" y="80" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#a3a3a3" text-anchor="middle">Sartaroshlar</text>
+<text x="324" y="80" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle">Buyurtmalarim</text>
+<rect id="active-indicator" x="274" y="100" width="100" height="3" fill="#ff4fa3"/>
+</g>
+<g id="tabs">
+<rect x="0" y="103" width="390" height="48" fill="#ffffff"/>
+<rect x="0" y="150" width="390" height="1" fill="#e3e3e3"/>
+<text x="97.5" y="132" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">Faol<tspan fill="#5c5c5c" font-weight="500" dx="6">1</tspan></text>
+<text x="292.5" y="132" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#5c5c5c" text-anchor="middle">Tarix<tspan font-weight="500" dx="6">4</tspan></text>
+<rect id="tab-indicator" x="0" y="148" width="195" height="3" fill="#d6006f"/>
+</g>
+<g id="booking-ticket (active)">
+<rect x="16.5" y="175.5" width="357" height="313" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="32" y="227" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111" letter-spacing="-0.8">15:30</text>
+<text x="32" y="251" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5c5c5c">Ertaga, 24 Noyabr</text>
+<g id="status-chip / Tasdiqlangan">
+<rect x="220" y="191" width="138" height="24" rx="12" fill="#e8f4ec"/>
+<circle cx="234" cy="203" r="3" fill="#137a3a"/>
+<text x="243" y="207" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#137a3a" letter-spacing="0.88">TASDIQLANGAN</text>
+</g>
+<rect x="17" y="267" width="356" height="1" fill="#e3e3e3"/>
+<g id="icon-user" transform="translate(32 282) scale(0.75)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></g>
+<text x="58" y="297" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#111111"><tspan font-weight="700">Alisher Qosimov</tspan> · Usta Barber</text>
+<g id="icon-pin" transform="translate(32 308) scale(0.75)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.2A7 7 0 0 1 19 9.8C19 14.9 12 21 12 21z"/><circle cx="12" cy="10" r="2.5"/></g>
+<text x="58" y="323" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Chilonzor-9, Qatortol koʻchasi 12</text>
+<g id="icon-clock" transform="translate(32 334) scale(0.75)" color="#5c5c5c" fill="none" stroke="#5c5c5c" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g>
+<text x="58" y="349" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111">Soch olish, Soqol tekislash · 50 daq</text>
+<rect x="32" y="369" width="326" height="1" fill="#e3e3e3"/>
+<text x="32" y="395" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111">Jami</text>
+<text x="358" y="395" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="end">95 000 soʻm</text>
+<text x="32" y="419" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5c5c5c">Toʻlov sartaroshxonada (naqd yoki karta)</text>
+<g id="button-secondary">
+<rect x="32.5" y="437.5" width="139" height="35" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<g id="icon-phone" transform="translate(48 446) scale(0.75)" color="#111111" fill="none" stroke="#111111" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></g>
+<text x="74" y="460.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111111">Qoʻngʻiroq</text>
+</g>
+<g id="button-danger">
+<text x="240" y="460.04" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#c0261b" text-anchor="middle" text-decoration="underline">Bekor qilish</text>
+</g>
+</g>
+<g id="button-secondary">
+<rect x="16.5" y="513.5" width="357" height="47" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="195" y="542.4" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="middle">Yangi buyurtma</text>
+</g>
+<rect id="home-indicator" x="128" y="830" width="134" height="5" rx="2.5" fill="#111111"/>
+</g>
+</g>
+</svg>

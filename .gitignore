@@ -1,0 +1,8 @@
+ios
+build
+*.iml
+
+pubspec.lock
+.dart_tool
+.metadata
+.flutter-plugins-dependencies
