@@ -6,3 +6,5 @@ pubspec.lock
 .dart_tool
 .metadata
 .flutter-plugins-dependencies
+.idea
+android
